@@ -1,0 +1,29 @@
+﻿# Node dependencies
+node_modules/
+
+# Build / output
+dist/
+build/
+.vite/
+.out/
+
+# macOS junk
+__MACOSX/
+.DS_Store
+._*
+
+# logs / env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+
+# lockfiles if you don't want to include them (optional)
+# package-lock.json
